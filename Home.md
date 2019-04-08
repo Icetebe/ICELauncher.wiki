@@ -1,1 +1,5 @@
-Welcome to the ICELaucher wiki!
+欢迎您使用ICELauncher
+
+该Wiki会帮您解决所有在使用/研究ICE启动器上的问题 在右边的索引侧边框，您可以开始选择阅读您感兴趣的条目
+
+希望您使用愉快！
