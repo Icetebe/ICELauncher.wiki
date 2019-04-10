@@ -1,4 +1,5 @@
 用户帮助
+
 异常流程： 解析版本 -> 尝试解压naive包中dll ->无法找到native包 -> 抛出该异常
 
 该异常是因为启动器在启动时无法找到需要的native库文件，导致无法检查/解压依赖DLL库文件
@@ -7,12 +8,16 @@ native库是一个jar包，您将其解压后能见到其中的dll文件
 如果该dll库不存在，将会导致游戏无法正常运行（闪退/崩溃/功能缺失/卡顿等）
 
 解决方案：
+
 一般来说启动器会自动为您补全native库，但某种原因会导致该功能失效
 更多情况下，是因为启动器设置中关闭了自动补全游戏文件功能
 请进入设置，打开自动补全功能
 若还是不行，请尝试重启，打开开发者模式在GITHUB Issues中将报告反馈给我们
 
+
+
 开发者帮助
+
 该启动异常（继承系统异常）中有两个扩展成员：
 public Native LostNative { get; private set; } public string LostPath { get; private set; }
 LostNative是丢失Native的Native信息实例，其中包括包名，库名，版本等信息，不可写
